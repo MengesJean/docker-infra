@@ -1,1 +1,3 @@
-certs
+# Generated certificates and private keys — regenerated locally via certs/regen.sh.
+# domains.txt, regen.sh, and any other helper files in certs/ stay versioned.
+certs/*.pem

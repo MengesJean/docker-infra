@@ -1,0 +1,10 @@
+# One domain per line. Lines starting with # are ignored.
+# Run ./regen.sh after editing to rebuild the shared cert.
+# Remember: TLS wildcards only match ONE label — add a new entry per sub-level.
+
+*.dev.localhost
+dev.localhost
+
+# OpsBoard
+*.ops-board.dev.localhost
+ops-board.dev.localhost
